@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/creditcard.csv
+data/unseen_transactions.csv
+outputs/
+.venv/

@@ -1,0 +1,13 @@
+# Pinned versions used to produce every number in the report (Python 3.13; also tested-compatible with 3.10+)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+joblib==1.6.0
+matplotlib==3.11.2
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.13.5
+httpx==0.29.0
+pytest==9.1.1

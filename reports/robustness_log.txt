@@ -1,0 +1,14 @@
+200  Valid transaction                      scored by primary_lightgbm, p=2.00e-06, decision=APPROVE
+200  3 PCA features missing / null          scored by primary_lightgbm, p=2.00e-06, decision=APPROVE; warning: 3 missing feature(s) imputed with training median: V4,V7,V9
+200  All 28 PCA features missing            scored by primary_lightgbm, p=1.60e-05, decision=REVIEW; warning: 28 of 30 features missing - routed to manual review
+200  Extreme outlier V14 = -1e9             scored by primary_lightgbm, p=3.47e-03, decision=APPROVE; warning: V14=-1e+09 far outside training range [-19.21, 10.53]; value clipped
+200  Amount = 999,999 (max allowed)         scored by primary_lightgbm, p=6.00e-06, decision=APPROVE; warning: Amount=1e+06 far outside training range [0, 1.966e+04]; value clipped
+422  Amount = 2,000,000 (above limit)       rejected: Amount - Input should be less than or equal to 1000000
+422  Negative Amount                        rejected: Amount - Input should be greater than or equal to 0
+422  Amount as text 'abc'                   rejected: Amount - Input should be a valid number, unable to parse string as a number
+200  Amount as numeric string '42.5'        scored by primary_lightgbm, p=2.00e-06, decision=APPROVE
+422  Required field Time missing            rejected: Time - Field required
+422  Unknown field 'amout'                  rejected: amout - Extra inputs are not permitted
+422  Infinity in V3                         rejected: V3 - Input should be a finite number
+422  Empty transaction_id                   rejected: transaction_id - String should have at least 1 character
+422  Body is not JSON                       rejected: 0 - JSON decode error

@@ -1,0 +1,48 @@
+
+=== 1_natural_vs_whole_day_reference: 56,746 rows ===
+{"reference_rows": 20000, "hour_matched": false, "features_alert": 8, "features_warn": 8, "score_psi": 0.0957, "flag_rate_reference": 0.0025, "flag_rate_current": 0.0012, "retrain_recommended": true}
+    feature    psi   ks_d          ks_p  missing_rate status  ks_significant
+hour_of_day 4.7025 0.6281  0.000000e+00           0.0  ALERT            True
+         V1 1.4622 0.3570  0.000000e+00           0.0  ALERT            True
+         V3 1.0882 0.4677  0.000000e+00           0.0  ALERT            True
+        V28 0.7123 0.2984  0.000000e+00           0.0  ALERT            True
+        V11 0.4187 0.1859  0.000000e+00           0.0  ALERT            True
+        V25 0.3777 0.2808  0.000000e+00           0.0  ALERT            True
+        V15 0.2810 0.2222  0.000000e+00           0.0  ALERT            True
+        V12 0.2796 0.1088 5.167354e-153           0.0  ALERT            True
+
+=== 2_natural_vs_hour_matched_reference: 56,746 rows ===
+{"reference_rows": 7745, "hour_matched": true, "features_alert": 9, "features_warn": 7, "score_psi": 0.0467, "flag_rate_reference": 0.00142, "flag_rate_current": 0.0012, "retrain_recommended": false}
+feature    psi   ks_d          ks_p  missing_rate status  ks_significant
+     V1 1.5891 0.4205  0.000000e+00           0.0  ALERT            True
+     V3 1.5306 0.5388  0.000000e+00           0.0  ALERT            True
+    V28 1.0258 0.3614  0.000000e+00           0.0  ALERT            True
+    V25 0.4931 0.3153  0.000000e+00           0.0  ALERT            True
+    V15 0.4916 0.3083  0.000000e+00           0.0  ALERT            True
+    V11 0.3599 0.1672 6.003862e-167           0.0  ALERT            True
+     V5 0.3571 0.2678  0.000000e+00           0.0  ALERT            True
+    V22 0.3379 0.2142 5.972853e-275           0.0  ALERT            True
+
+=== 3_simulated_drift_vs_hour_matched_reference: 56,746 rows ===
+{"reference_rows": 7745, "hour_matched": true, "features_alert": 10, "features_warn": 9, "score_psi": 0.2562, "flag_rate_reference": 0.00142, "flag_rate_current": 0.00141, "retrain_recommended": true}
+feature    psi   ks_d          ks_p  missing_rate         status  ks_significant
+     V1 1.5888 0.4210  0.000000e+00        0.0494 ALERT(missing)            True
+     V3 1.5321 0.5395  0.000000e+00        0.0487 ALERT(missing)            True
+    V28 1.0258 0.3614  0.000000e+00        0.0000          ALERT            True
+    V25 0.4931 0.3153  0.000000e+00        0.0000          ALERT            True
+    V15 0.4916 0.3083  0.000000e+00        0.0000          ALERT            True
+    V11 0.3599 0.1672 6.003862e-167        0.0000          ALERT            True
+     V5 0.3571 0.2678  0.000000e+00        0.0000          ALERT            True
+    V22 0.3379 0.2142 5.972853e-275        0.0000          ALERT            True
+
+=== 4_simulated_drift_vs_previous_window: 56,746 rows ===
+{"reference_rows": 56746, "hour_matched": false, "features_alert": 4, "features_warn": 2, "score_psi": 0.0866, "flag_rate_reference": 0.0012, "flag_rate_current": 0.00141, "retrain_recommended": false}
+feature    psi   ks_d  ks_p  missing_rate         status  ks_significant
+     V4 0.5653 0.3075   0.0        0.0000          ALERT            True
+    V12 0.2142 0.1347   0.0        0.0000           WARN            True
+ Amount 0.1716 0.1224   0.0        0.0000           WARN            True
+     V2 0.0000 0.0008   1.0        0.0508 ALERT(missing)           False
+     V5 0.0000 0.0000   1.0        0.0000             ok           False
+     V3 0.0000 0.0007   1.0        0.0487 ALERT(missing)           False
+     V6 0.0000 0.0000   1.0        0.0000             ok           False
+     V7 0.0000 0.0000   1.0        0.0000             ok           False

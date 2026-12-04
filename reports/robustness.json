@@ -1,0 +1,72 @@
+[
+  {
+    "case": "Valid transaction",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=2.00e-06, decision=APPROVE"
+  },
+  {
+    "case": "3 PCA features missing / null",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=2.00e-06, decision=APPROVE; warning: 3 missing feature(s) imputed with training median: V4,V7,V9"
+  },
+  {
+    "case": "All 28 PCA features missing",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=1.60e-05, decision=REVIEW; warning: 28 of 30 features missing - routed to manual review"
+  },
+  {
+    "case": "Extreme outlier V14 = -1e9",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=3.47e-03, decision=APPROVE; warning: V14=-1e+09 far outside training range [-19.21, 10.53]; value clipped"
+  },
+  {
+    "case": "Amount = 999,999 (max allowed)",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=6.00e-06, decision=APPROVE; warning: Amount=1e+06 far outside training range [0, 1.966e+04]; value clipped"
+  },
+  {
+    "case": "Amount = 2,000,000 (above limit)",
+    "status": 422,
+    "outcome": "rejected: Amount - Input should be less than or equal to 1000000"
+  },
+  {
+    "case": "Negative Amount",
+    "status": 422,
+    "outcome": "rejected: Amount - Input should be greater than or equal to 0"
+  },
+  {
+    "case": "Amount as text 'abc'",
+    "status": 422,
+    "outcome": "rejected: Amount - Input should be a valid number, unable to parse string as a number"
+  },
+  {
+    "case": "Amount as numeric string '42.5'",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=2.00e-06, decision=APPROVE"
+  },
+  {
+    "case": "Required field Time missing",
+    "status": 422,
+    "outcome": "rejected: Time - Field required"
+  },
+  {
+    "case": "Unknown field 'amout'",
+    "status": 422,
+    "outcome": "rejected: amout - Extra inputs are not permitted"
+  },
+  {
+    "case": "Infinity in V3",
+    "status": 422,
+    "outcome": "rejected: V3 - Input should be a finite number"
+  },
+  {
+    "case": "Empty transaction_id",
+    "status": 422,
+    "outcome": "rejected: transaction_id - String should have at least 1 character"
+  },
+  {
+    "case": "Body is not JSON",
+    "status": 422,
+    "outcome": "rejected: 0 - JSON decode error"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "cutoffs_seconds": [
+    120393.0,
+    145234.0
+  ],
+  "splits": [
+    {
+      "split": "train",
+      "rows": 170235,
+      "fraud": 342,
+      "fraud_rate_pct": 0.201,
+      "time_from_h": 0.0,
+      "time_to_h": 33.44
+    },
+    {
+      "split": "val",
+      "rows": 56745,
+      "fraud": 57,
+      "fraud_rate_pct": 0.1,
+      "time_from_h": 33.44,
+      "time_to_h": 40.34
+    },
+    {
+      "split": "test",
+      "rows": 56746,
+      "fraud": 74,
+      "fraud_rate_pct": 0.13,
+      "time_from_h": 40.34,
+      "time_to_h": 48.0
+    }
+  ]
+}

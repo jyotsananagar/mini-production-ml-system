@@ -1,0 +1,51 @@
+{
+  "requests_per_test": 2000,
+  "machine": "2 vCPU, Python 3.13.18",
+  "A_single_sequential_ms": {
+    "n": 2000,
+    "mean": 5.782,
+    "p50": 5.53,
+    "p95": 7.248,
+    "p99": 10.038,
+    "max": 24.648
+  },
+  "B_single_8_concurrent_ms": {
+    "n": 2000,
+    "mean": 52.998,
+    "p50": 51.821,
+    "p95": 78.189,
+    "p99": 106.659,
+    "max": 151.703,
+    "requests_per_s": 126.2
+  },
+  "C_batch100_ms": {
+    "n": 20,
+    "mean": 12.087,
+    "p50": 11.694,
+    "p95": 14.699,
+    "p99": 15.095,
+    "max": 15.194,
+    "records_per_s": 8273.6
+  },
+  "D_fallback_logreg_sequential_ms": {
+    "n": 1000,
+    "mean": 5.285,
+    "p50": 5.058,
+    "p95": 6.422,
+    "p99": 8.847,
+    "max": 34.084
+  },
+  "E_model_only_single_row_ms": {
+    "n": 1000,
+    "mean": 1.839,
+    "p50": 1.765,
+    "p95": 2.057,
+    "p99": 3.408,
+    "max": 17.433
+  },
+  "F_batch_cli_records_per_s_by_chunk": {
+    "1000": 24966.6,
+    "10000": 38675.4,
+    "50000": 36737.3
+  }
+}

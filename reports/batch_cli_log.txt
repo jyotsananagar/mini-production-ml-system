@@ -1,0 +1,14 @@
+2026-11-27 17:42:53,112 INFO predict_batch: model 1.0.0 loaded, status=ok
+2026-11-27 17:42:54,455 INFO predict_batch: scored 50000 rows so far (37321 rows/s)
+2026-11-27 17:42:54,645 INFO predict_batch: scored 56746 rows so far (37095 rows/s)
+2026-11-27 17:42:54,645 INFO predict_batch: done: {"input": "data/unseen_transactions.csv", "output": "outputs/scored_unseen.csv", "rows": 56746, "flagged": 68, "rows_with_warnings": 0, "fallback_rows": 0, "seconds": 1.53, "throughput_rows_per_s": 37090.4}
+{
+  "input": "data/unseen_transactions.csv",
+  "output": "outputs/scored_unseen.csv",
+  "rows": 56746,
+  "flagged": 68,
+  "rows_with_warnings": 0,
+  "fallback_rows": 0,
+  "seconds": 1.53,
+  "throughput_rows_per_s": 37090.4
+}

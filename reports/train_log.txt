@@ -1,0 +1,56 @@
+2026-11-27 17:40:01,826 INFO data_pipeline: Loaded 283726 rows, dropped 1081 exact duplicates
+2026-11-27 17:40:12,059 INFO train: trial {'scale_pos_weight': 1.0, 'num_leaves': 15, 'min_child_samples': 20} -> val PR-AUC 0.7730 (iter 232)
+2026-11-27 17:40:18,230 INFO train: trial {'scale_pos_weight': 1.0, 'num_leaves': 15, 'min_child_samples': 100} -> val PR-AUC 0.7709 (iter 264)
+2026-11-27 17:40:23,690 INFO train: trial {'scale_pos_weight': 1.0, 'num_leaves': 31, 'min_child_samples': 20} -> val PR-AUC 0.7751 (iter 166)
+2026-11-27 17:40:29,220 INFO train: trial {'scale_pos_weight': 1.0, 'num_leaves': 31, 'min_child_samples': 100} -> val PR-AUC 0.7747 (iter 167)
+2026-11-27 17:40:39,804 INFO train: trial {'scale_pos_weight': 22.28818426643895, 'num_leaves': 15, 'min_child_samples': 20} -> val PR-AUC 0.7535 (iter 481)
+2026-11-27 17:40:51,724 INFO train: trial {'scale_pos_weight': 22.28818426643895, 'num_leaves': 15, 'min_child_samples': 100} -> val PR-AUC 0.7800 (iter 519)
+2026-11-27 17:41:00,878 INFO train: trial {'scale_pos_weight': 22.28818426643895, 'num_leaves': 31, 'min_child_samples': 20} -> val PR-AUC 0.7577 (iter 304)
+2026-11-27 17:41:08,810 INFO train: trial {'scale_pos_weight': 22.28818426643895, 'num_leaves': 31, 'min_child_samples': 100} -> val PR-AUC 0.7800 (iter 263)
+2026-11-27 17:41:36,069 INFO train: trial {'scale_pos_weight': 496.7631578947368, 'num_leaves': 15, 'min_child_samples': 20} -> val PR-AUC 0.7474 (iter 1500)
+2026-11-27 17:42:04,059 INFO train: trial {'scale_pos_weight': 496.7631578947368, 'num_leaves': 15, 'min_child_samples': 100} -> val PR-AUC 0.7712 (iter 1497)
+2026-11-27 17:42:22,988 INFO train: trial {'scale_pos_weight': 496.7631578947368, 'num_leaves': 31, 'min_child_samples': 20} -> val PR-AUC 0.7662 (iter 762)
+2026-11-27 17:42:41,654 INFO train: trial {'scale_pos_weight': 496.7631578947368, 'num_leaves': 31, 'min_child_samples': 100} -> val PR-AUC 0.7490 (iter 762)
+{
+  "dummy_prior": {
+    "val_pr_auc": 0.0010044937879989425
+  },
+  "rule": {
+    "feature": "V17",
+    "threshold": -2.631659397439999,
+    "train_f1": 0.7642752562225475,
+    "val_pr_auc": 0.48046700865579134,
+    "val_f1": 0.5306122448979592
+  },
+  "logreg": {
+    "val_pr_auc": 0.772116361148846,
+    "threshold": 0.9999282439050658,
+    "val_cost": 4710.09,
+    "fit_seconds": 0.95
+  },
+  "lightgbm": {
+    "val_pr_auc": 0.7800082068190933,
+    "threshold": 0.585,
+    "val_cost": 4699.1,
+    "params": {
+      "scale_pos_weight": 22.28818426643895,
+      "num_leaves": 15,
+      "min_child_samples": 100
+    },
+    "best_iteration": 519
+  },
+  "no_model_val_cost": 12801.09
+}
+ scale_pos_weight  num_leaves  min_child_samples  best_iter  val_pr_auc
+            22.29          31                100        263      0.7800
+            22.29          15                100        519      0.7800
+             1.00          31                 20        166      0.7751
+             1.00          31                100        167      0.7747
+             1.00          15                 20        232      0.7730
+           496.76          15                100       1497      0.7712
+             1.00          15                100        264      0.7709
+           496.76          31                 20        762      0.7662
+            22.29          31                 20        304      0.7577
+            22.29          15                 20        481      0.7535
+           496.76          31                100        762      0.7490
+           496.76          15                 20       1500      0.7474
