@@ -44,7 +44,7 @@ mini-production-ml-system/
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/mini-production-ml-system.git
+git clone https://github.com/jyotsananagar/mini-production-ml-system.git
 cd mini-production-ml-system
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
